@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+D:\session-tracking\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1920929232.index
+2211285139.index
+537688145.index
+2779117983.index
+2389029659.index
+1272868574.index
+1590892391.index

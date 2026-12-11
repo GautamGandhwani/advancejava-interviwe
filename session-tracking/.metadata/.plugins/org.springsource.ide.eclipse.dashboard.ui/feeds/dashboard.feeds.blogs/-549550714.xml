@@ -1,0 +1,498 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Spring]]></title><description><![CDATA[Level up your Java code and explore what Spring can do for you.]]></description><link>https://spring.io</link><generator>GatsbyJS</generator><lastBuildDate>Thu, 10 Dec 2026 09:52:02 GMT</lastBuildDate><item><title><![CDATA[A Bootiful Podcast: Microsoft’s Full-Stack AI Bet: Agents, Security, and the Future of Development]]></title><link>https://spring.io/blog/2026/12/10/a-bootiful-podcast-patrick-chanezon</link><guid isPermaLink="true">https://spring.io/blog/2026/12/10/a-bootiful-podcast-patrick-chanezon</guid><dc:creator><![CDATA[joshlong]]></dc:creator><pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;Patrick Chanezon joins the show to unpack Microsoft’s big AI bet: a full-stack platform for the age of agents, from Azure infrastructure and multi-model routing to Microsoft IQ, security, and sovereign cloud. He and Josh dig into GitHub Copilot Fusion, the rise of local models, why cyber defense is becoming an AI arms race, and how Microsoft is helping developers build, govern, and measure agentic systems at scale. If you want a sharp look at where AI development is headed next, this one’s packed.&lt;/p&gt;
+&lt;iframe title=&quot;Microsoft’s Full-Stack AI Bet: Agents, Security, and the Future of Development&quot; allowtransparency=&quot;true&quot; height=&quot;300&quot; width=&quot;100%&quot; style=&quot;border: none; min-width: min(100%, 430px);height:300px;&quot; scrolling=&quot;no&quot; data-name=&quot;pb-iframe-player&quot; src=&quot;https://www.podbean.com/player-v2/?from=embed&amp;i=ip4f4-1bd3b36-pb&amp;square=1&amp;share=1&amp;download=1&amp;fonts=Arial&amp;skin=1&amp;font-color=&amp;rtl=0&amp;logo_link=&amp;btn-skin=7&amp;size=300&quot; loading=&quot;lazy&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;</content:encoded></item><item><title><![CDATA[Spring Tools 5.5.0 released]]></title><link>https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released</link><guid isPermaLink="true">https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released</guid><dc:creator><![CDATA[martinlippert]]></dc:creator><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;On behalf of the team and everyone who has contributed, I am pleased to announce the 5.5.0 release of the Spring Tools
+for Visual Studio Code, Claude Code, Cursor, Eclipse, and Theia.&lt;/p&gt;
+&lt;h4 id=&quot;hightlights&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#hightlights&quot; aria-label=&quot;hightlights permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Hightlights&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Logical Structure View Improvements:&lt;/strong&gt; The Logical Structure view now supports showing elements from dependencies and can highlight changes as you (or your agent) go.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Enhanced Agent Support:&lt;/strong&gt; The Spring Tools for Claude Code plugin got a lot of new features and improvements as well as variants that work with Codex, Copilot CLI, and OpenCode.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Performance Improvements:&lt;/strong&gt; This release includes (again) a number of performance and footprint improvements&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id=&quot;updates-to-the-spring-tools-for-eclipse-distribution&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#updates-to-the-spring-tools-for-eclipse-distribution&quot; aria-label=&quot;updates to the spring tools for eclipse distribution permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Updates to the Spring Tools for Eclipse distribution&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;updated to the latest Eclipse 2026-12 release (&lt;a href=&quot;https://eclipseide.org/release/noteworthy/&quot;&gt;new and noteworthy&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Detailed changes can be found in the release notes: &lt;a href=&quot;https://github.com/spring-projects/spring-tools/releases/tag/5.5.0.RELEASE&quot;&gt;https://github.com/spring-projects/spring-tools/releases/tag/5.5.0.RELEASE&lt;/a&gt;&lt;/p&gt;
+&lt;h4 id=&quot;cve-reports&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#cve-reports&quot; aria-label=&quot;cve reports permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;CVE reports&lt;/h4&gt;
+&lt;p&gt;This release addresses the following CVEs:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://spring.io/security/cve-2026-123885&quot;&gt;CVE-2026-123885&lt;/a&gt; &quot;live information startup mode is vulnerable for remote code execution&quot;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id=&quot;downloads&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#downloads&quot; aria-label=&quot;downloads permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Downloads&lt;/h4&gt;
+&lt;p&gt;To download the distribution for Eclipse and find links to the marketplace entries for Visual Studio Code, Cursor, and Theia, please go visit:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Spring Tools: &lt;a href=&quot;https://spring.io/tools/&quot;&gt;https://spring.io/tools/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Next up is the 5.6.0 release, currently scheduled for mid March 2027.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Inside ModelGraphAgent: your agent as a graph]]></title><link>https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent</link><guid isPermaLink="true">https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent</guid><dc:creator><![CDATA[ebottard]]></dc:creator><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;In the &lt;a href=&quot;https://spring.io/blog/2026/12/03/spring-ai-agent-announcement&quot;&gt;announcement&lt;/a&gt;, we showed a &lt;code&gt;ModelGraphAgent&lt;/code&gt;: a research agent made of a tool-calling loop, a compliance guardrail and a human approval step.
+We promised a closer look at how it works.
+This post opens the hood.&lt;/p&gt;
+&lt;p&gt;We start with why a graph is a good foundation for an agent at all.
+Then we build one piece by piece, from a single typed node up to a run that survives a crash and waits days for a human answer.&lt;/p&gt;
+&lt;p&gt;Throughout the post, we use one small example: a trip assistant.
+Given a &lt;code&gt;Trip&lt;/code&gt;, it forecasts the weather with the help of tools, asks a human whether to go ahead, then produces a &lt;code&gt;PackingList&lt;/code&gt;.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-java&quot;&gt;record Trip(String city, int days) {}
+record Forecast(String summary, boolean rainExpected) {}
+record Approval(boolean approved, String comment) {}
+record PackingList(List&amp;#x3C;String&gt; items) {}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&quot;why-a-graph-in-the-first-place&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#why-a-graph-in-the-first-place&quot; aria-label=&quot;why a graph in the first place permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Why a graph in the first place?&lt;/h2&gt;
+&lt;p&gt;The simplest possible agent is a model in a loop.
+The model answers, or asks for tools, we run them and send the results back, and we start over until the model answers without asking for any tool.
+It is remarkably capable, and for open-ended problems where nobody can predict the steps, it is exactly what you want.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://static.spring.io/blog/ebottard/20261209/control-vs-autonomy.svg&quot; alt=&quot;A model in a loop versus a graph&quot;&gt;&lt;/p&gt;
+&lt;p&gt;The trouble starts when an application needs more control than that.
+You want the first step to always be a given tool call, because skipping it is never right.
+You want a check on the final answer before it leaves the system.
+You want a human to approve before anything with side effects happens.
+You want a cheaper model for one stage and a stricter prompt for another.
+In a plain loop, every one of those is a request you make to the model and hope for the best.&lt;/p&gt;
+&lt;p&gt;A graph turns the shape of the work into something you write down.
+Nodes do the work: a model call, a tool execution, a plain Java function, a whole other agent.
+Edges decide what happens next, and they can look at the output of the previous node to do so.
+Cycles are allowed, since the tool loop itself is a graph with one cycle in it, and they are bounded by an iteration budget.
+The model still does what it is good at, inside the nodes where you invite it to.&lt;/p&gt;
+&lt;p&gt;This brings a few things that are hard to get otherwise:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Wiring checked by the compiler.&lt;/strong&gt; When nodes and edges are typed, connecting two things that don&apos;t fit is a compile error rather than a surprise in production.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A natural unit of progress.&lt;/strong&gt; The boundary between two nodes is a well-defined place to save state, to pause for a human, to emit an event, or to resume after a failure.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A structure you can see.&lt;/strong&gt; A graph is data as much as code, so it can be drawn, reviewed and discussed, which is much harder for a loop buried in a framework.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;An honest caveat, though: a graph is not always the answer.
+If the control flow is not the hard part of your problem, ordinary code calling a model is simpler, and you should prefer it.&lt;/p&gt;
+&lt;h2 id=&quot;big-and-small-one-model-at-every-scale&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#big-and-small-one-model-at-every-scale&quot; aria-label=&quot;big and small one model at every scale permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Big and small: one model at every scale&lt;/h2&gt;
+&lt;p&gt;There are two places where a graph helps, and they sit at very different scales.&lt;/p&gt;
+&lt;p&gt;At the large scale, a &lt;strong&gt;workflow&lt;/strong&gt; orchestrates several agents: triage a request, forecast, book.
+Each step is an agent with its own model and tools, and the graph decides the order, the branches and what runs in parallel.
+A &lt;code&gt;GraphAgent&lt;/code&gt; is the agent for this job: it has no model of its own, only nodes.&lt;/p&gt;
+&lt;p&gt;At the small scale, the graph is the &lt;strong&gt;harness around a single model&lt;/strong&gt;: the tool loop, a validation of the answer, a question to a human.
+This is what a &lt;code&gt;ModelGraphAgent&lt;/code&gt; is.
+It owns a model and its tools, and the graph decides every model call and every tool execution.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://static.spring.io/blog/ebottard/20261209/big-and-small.svg&quot; alt=&quot;The same graph model at three scales&quot;&gt;&lt;/p&gt;
+&lt;p&gt;The point of this design is that these are not two different technologies.
+They use the same &lt;code&gt;Node&lt;/code&gt;, &lt;code&gt;Graph&lt;/code&gt;, execution context and features.
+A workflow step can be a subagent, which is itself a graph, whose own steps include a subgraph, which is again a graph, like the tool loop.
+Zooming in teaches you nothing new, and zooming out neither: what you learn at one level applies to the other.&lt;/p&gt;
+&lt;p&gt;The rest of the post is about the concepts underneath, which is why we mostly talk about &lt;code&gt;ModelGraphAgent&lt;/code&gt;: it uses all of them.&lt;/p&gt;
+&lt;h2 id=&quot;agents-are-about-your-domain-not-about-messages&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#agents-are-about-your-domain-not-about-messages&quot; aria-label=&quot;agents are about your domain not about messages permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Agents are about your domain, not about messages&lt;/h2&gt;
+&lt;p&gt;Let&apos;s start with the contract.
+An agent is an &lt;code&gt;Agent&amp;#x3C;I, O&gt;&lt;/code&gt;: it takes an &lt;code&gt;I&lt;/code&gt; and produces an &lt;code&gt;O&lt;/code&gt;, and those should typically be rich domain types.
+Not a string and not a list of chat messages, but a &lt;code&gt;Trip&lt;/code&gt; and a &lt;code&gt;Forecast&lt;/code&gt;.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-java&quot;&gt;Graph&amp;#x3C;Trip, Forecast&gt; forecast = ToolCallLoop.builder()
+    .inputType(Trip.class, trip -&gt; &quot;Forecast the weather in &quot; + trip.city() + &quot; for &quot; + trip.days() + &quot; days&quot;)
+    .outputType(Forecast.class)
+    .build();
+Agent&amp;#x3C;Trip, Forecast&gt; forecaster = ModelGraphAgent.builder(forecast, chatModel)
+    .tools(new WeatherTools())
+    .instructions(&quot;You are a weather forecaster&quot;)
+    .build();
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Callers of &lt;code&gt;forecaster&lt;/code&gt; never see a prompt.
+The conversation with the model still exists, of course, but it is kept in a side channel of the run, in &lt;code&gt;ExecutionContext.getConversation()&lt;/code&gt;.
+Nodes that talk to the model read and extend it, and the data flowing along the edges stays your own types.&lt;/p&gt;
+&lt;p&gt;This separation matters.
+The edges of your graph carry business data that you can test, serialize and reason about, while the conversation is the working memory of the model.&lt;/p&gt;
+&lt;h2 id=&quot;anatomy-of-a-graph&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#anatomy-of-a-graph&quot; aria-label=&quot;anatomy of a graph permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Anatomy of a graph&lt;/h2&gt;
+&lt;p&gt;A graph is made of nodes and edges between them, with a &lt;code&gt;start&lt;/code&gt; and an &lt;code&gt;end&lt;/code&gt;.
+A &lt;code&gt;Node&amp;#x3C;I, O&gt;&lt;/code&gt; turns an &lt;code&gt;I&lt;/code&gt; into an &lt;code&gt;O&lt;/code&gt;, and a &lt;code&gt;Graph&amp;#x3C;I, O&gt;&lt;/code&gt; is itself typed by what enters at &lt;code&gt;start&lt;/code&gt; and what comes out at &lt;code&gt;end&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://static.spring.io/blog/ebottard/20261209/graph-anatomy.svg&quot; alt=&quot;Anatomy of a typed graph&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Edges are typed too.
+You can connect the output of a node to the input of another one only if the types fit, so trying to connect &lt;code&gt;forecast&lt;/code&gt; straight to &lt;code&gt;pack&lt;/code&gt; doesn&apos;t compile: a &lt;code&gt;Forecast&lt;/code&gt; is not an &lt;code&gt;Approval&lt;/code&gt;.
+When two nodes don&apos;t quite fit, a transforming edge converts the value on the way.&lt;/p&gt;
+&lt;p&gt;One more design choice is worth noting: a node declares the &lt;strong&gt;context&lt;/strong&gt; it needs, and the agent running the graph provides it.
+A plain node needs nothing.
+A node that merely reads or writes run data asks for an &lt;code&gt;ExecutionContext&lt;/code&gt;, and a node that talks to the model asks for a &lt;code&gt;ModelExecutionContext&lt;/code&gt;.
+A &lt;code&gt;GraphAgent&lt;/code&gt;, which has no model, refuses to be built if one of its nodes needs one, so the mistake shows up when you build the agent, not in the middle of a run.&lt;/p&gt;
+&lt;h2 id=&quot;wiring-nodes&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#wiring-nodes&quot; aria-label=&quot;wiring nodes permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Wiring nodes&lt;/h2&gt;
+&lt;p&gt;For a straight line, &lt;code&gt;Graph.sequence(..)&lt;/code&gt; is all it takes.
+Here is the graph of our trip assistant: the tool loop as a subgraph, a node that remembers the forecast, an approval step, then the packing list.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-java&quot;&gt;Graph&amp;#x3C;Trip, PackingList&gt; graph = Graph.sequence(AgentNodes.subgraph(&quot;forecast&quot;, forecast))
+    .then(remember)
+    .then(approve)
+    .then(pack)
+    .build();
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;For anything with branches or cycles, &lt;code&gt;Graph.builder()&lt;/code&gt; lets you add each edge yourself.
+A plain edge is always taken, a conditional edge is taken only when the output of the node matches, and outgoing edges are tested in the order they were added.
+That is enough to say &quot;if the answer is rejected, go back and draft again&quot;, and the tool loop is built exactly like that.&lt;/p&gt;
+&lt;p&gt;Cycles are bounded by the &lt;strong&gt;iteration budget&lt;/strong&gt;: by default, an agent stops after 100 node executions, subgraphs and subagents included, so a runaway loop ends with an error rather than a bill.
+The budget can be tuned for an agent, or lowered for a subagent.&lt;/p&gt;
+&lt;h2 id=&quot;passing-data-around&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#passing-data-around&quot; aria-label=&quot;passing data around permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Passing data around&lt;/h2&gt;
+&lt;p&gt;Most of the time, data flows from one node to the next as the output of one is the input of the other.
+That is the preferred way: it is typed, visible in the graph and easy to test.&lt;/p&gt;
+&lt;p&gt;Sometimes a value is needed further down, past a few nodes that have nothing to do with it.
+Think of our forecast, needed again when we write the packing list, after the approval step.
+For this, every context has a typed &lt;strong&gt;storage&lt;/strong&gt;, indexed by typed keys.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-java&quot;&gt;static final Key&amp;#x3C;Forecast&gt; FORECAST = Key.of(&quot;forecast&quot;, Forecast.class);
+
+Node&amp;#x3C;Forecast, Forecast&gt; remember = AgentNodes.builder(&quot;remember&quot;)
+    .inputType(Forecast.class).outputType(Forecast.class)
+    .action((forecast, ctx) -&gt; { ctx.getStorage().set(FORECAST, forecast); return forecast; })
+    .build();
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Storage holds what the run itself &lt;em&gt;produces&lt;/em&gt;, and it is part of the run state: it is saved with the checkpoints and restored on resume, which is why its values must be serializable to JSON.&lt;/p&gt;
+&lt;p&gt;Its counterpart is &lt;strong&gt;attributes&lt;/strong&gt;: objects given &lt;em&gt;to&lt;/em&gt; the run, like a tenant, the authenticated caller or a trace id.
+Attributes are inherited by nested contexts, immutable once set, and not serialized, since they are set again on resume and can therefore hold live objects.
+A good rule of thumb: if a node produced it, it goes in storage, and if it was handed to the run, it is an attribute.&lt;/p&gt;
+&lt;h2 id=&quot;talking-to-the-model&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#talking-to-the-model&quot; aria-label=&quot;talking to the model permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Talking to the model&lt;/h2&gt;
+&lt;p&gt;Everything so far works for any graph agent.
+What does a &lt;code&gt;ModelGraphAgent&lt;/code&gt; add?
+Mostly one thing: its nodes can ask for a &lt;code&gt;ModelExecutionContext&lt;/code&gt;, which lets a node call the model and execute tools, without ever exposing the model or the tools themselves.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-java&quot;&gt;Node&amp;#x3C;Approval, PackingList&gt; pack = AgentNodes.builder(&quot;pack&quot;)
+    .inputType(Approval.class).outputType(PackingList.class)
+    .actionWithModel((approval, ctx) -&gt; ctx.callStructured(
+        new UserMessage(&quot;Packing list for &quot; + ctx.getStorage().get(FORECAST)), PackingList.class).value())
+    .build();
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;A model call sends the instructions of the agent as a system message, followed by a snapshot of the conversation.
+The call itself happens outside of any lock on the conversation, and when the model answers, the request and the reply are appended together in a single update.
+That keeps the conversation consistent, even when several branches of a graph work with it at the same time.&lt;/p&gt;
+&lt;p&gt;The same context offers &lt;code&gt;call(..)&lt;/code&gt; for a plain model call, &lt;code&gt;callStructured(..)&lt;/code&gt; to get a typed answer back, and &lt;code&gt;executeToolCalls(..)&lt;/code&gt; to run the tool calls the model asked for.
+A tool that fails with a runtime exception does not fail the run: its message is handed back to the model as the result of the call, so it can recover.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;AgentNodes&lt;/code&gt; also provides ready-made nodes for these common operations, like &lt;code&gt;callModel&lt;/code&gt;, &lt;code&gt;callModelStructured&lt;/code&gt; and &lt;code&gt;executeToolCalls&lt;/code&gt;, so most graphs combine a few of them with their own logic.&lt;/p&gt;
+&lt;h2 id=&quot;the-tool-loop-is-just-a-graph&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#the-tool-loop-is-just-a-graph&quot; aria-label=&quot;the tool loop is just a graph permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;The tool loop is just a graph&lt;/h2&gt;
+&lt;p&gt;Which brings us back to the loop we started from.
+The &lt;code&gt;ToolCallLoop&lt;/code&gt; we used above is not special machinery inside the agent: it is a plain graph, built from three ready-made nodes.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://static.spring.io/blog/ebottard/20261209/tool-loop-graph.svg&quot; alt=&quot;The tool call loop as a graph&quot;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;nodeSendInput&lt;/code&gt; calls the model with the input.
+If the model asks for tools, &lt;code&gt;nodeExecuteTool&lt;/code&gt; runs them and &lt;code&gt;nodeSendToolResult&lt;/code&gt; sends the results back, which may ask for more tools, and so on.
+When the model answers without asking for tools, the graph ends with that answer, converted to the output type.&lt;/p&gt;
+&lt;p&gt;Because it is a graph, you can use it as a building block and change what surrounds it.
+Used as the graph of an agent, it gives you the classic loop.
+Embedded as a subgraph, as in our example, it is one step among others.
+Because the next node sees the complete output of the previous one, adding a guardrail after it means adding a node that checks the final answer, before anything leaves the graph.
+If you need something the loop doesn&apos;t do, you can write the same thing yourself in a node, with &lt;code&gt;call(..)&lt;/code&gt; and &lt;code&gt;executeToolCalls(..)&lt;/code&gt;, and compose it the same way.&lt;/p&gt;
+&lt;h2 id=&quot;executioncontext-where-a-run-lives&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#executioncontext-where-a-run-lives&quot; aria-label=&quot;executioncontext where a run lives permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;ExecutionContext: where a run lives&lt;/h2&gt;
+&lt;p&gt;We have mentioned the context several times, so let&apos;s look at it properly.&lt;/p&gt;
+&lt;p&gt;An &lt;code&gt;ExecutionContext&lt;/code&gt; is created when an attempt to run an agent starts, and it ends with that attempt.
+It holds everything a run shares: the run identification, conversation, storage, attributes, and the pipeline that publishes events and back the concept of features, which we&apos;ll come to in a moment.&lt;/p&gt;
+&lt;p&gt;Contexts form a tree.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://static.spring.io/blog/ebottard/20261209/context-tree.svg&quot; alt=&quot;Tree of execution contexts&quot;&gt;&lt;/p&gt;
+&lt;p&gt;The root context belongs to the top-level agent.
+A &lt;strong&gt;subgraph&lt;/strong&gt; gets a nested context: it is a fragment of the same agent, so it shares the conversation of its parent, while having its own storage.
+A &lt;strong&gt;subagent&lt;/strong&gt; gets a nested context too, but its conversation is its own, derived from the one of its parent according to a &lt;em&gt;propagation&lt;/em&gt; we describe in the next section.
+Each &lt;strong&gt;parallel branch&lt;/strong&gt; runs in a nested context on its own thread, with a conversation forked from the parent by default, or isolated, and never merged back.&lt;/p&gt;
+&lt;p&gt;Each context knows its parent and its path from the root, like &lt;code&gt;forecast/&lt;/code&gt; or &lt;code&gt;reviews[security]/&lt;/code&gt;.
+Events carry that path, so you can always tell where in the tree something happened.&lt;/p&gt;
+&lt;h2 id=&quot;three-ways-to-compose&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#three-ways-to-compose&quot; aria-label=&quot;three ways to compose permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Three ways to compose&lt;/h2&gt;
+&lt;p&gt;Graphs compose with other things in exactly three ways.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://static.spring.io/blog/ebottard/20261209/composition.svg&quot; alt=&quot;Three ways to compose&quot;&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;A graph as a subgraph.&lt;/strong&gt; &lt;code&gt;AgentNodes.subgraph(name, graph)&lt;/code&gt; embeds a &lt;code&gt;Graph&amp;#x3C;A, B&gt;&lt;/code&gt; as a node of another graph.
+It is part of the same agent: it uses its model, tools, instructions and conversation.
+This is how we embedded the tool loop.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;An agent as a subagent.&lt;/strong&gt; &lt;code&gt;AgentNodes.subAgent(name, agent)&lt;/code&gt; embeds an &lt;code&gt;Agent&amp;#x3C;A, B&gt;&lt;/code&gt; as a node.
+It is another agent, with its own model, tools and instructions, and its conversation is set by its propagation: it starts from a copy of the parent&apos;s, from a copy with nothing going back, or from nothing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;An agent as a tool.&lt;/strong&gt; &lt;code&gt;AgentTools.asToolCallback(agent)&lt;/code&gt; exposes an &lt;code&gt;Agent&amp;#x3C;A, B&gt;&lt;/code&gt; to a model, which decides whether and when to call it, with the arguments it chooses.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre&gt;&lt;code class=&quot;language-java&quot;&gt;Node&amp;#x3C;Trip, Forecast&gt; viaSubgraph = AgentNodes.subgraph(&quot;forecast&quot;, forecast);
+Node&amp;#x3C;Trip, Forecast&gt; viaSubagent = AgentNodes.subAgent(&quot;forecast&quot;, forecaster);
+ToolCallback asTool = AgentTools.asToolCallback(forecaster);
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h2 id=&quot;beyond-a-straight-line&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#beyond-a-straight-line&quot; aria-label=&quot;beyond a straight line permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Beyond a straight line&lt;/h2&gt;
+&lt;p&gt;A graph has a single cursor, so parallelism is a node like any other.
+&lt;code&gt;AgentNodes.parallel(..)&lt;/code&gt; runs several nodes at once and returns when its branches are done, and a branch can be any node, including a subgraph or a subagent.&lt;/p&gt;
+&lt;p&gt;What counts as done is a &lt;code&gt;SelectionPolicy&lt;/code&gt;.
+You can wait for all branches, take the first success and cancel the rest, require a quorum within a timeout, or write your own policy.
+A combiner can then turn the outputs, even of branches of different types, into the single output of the node.&lt;/p&gt;
+&lt;p&gt;Each branch runs on its own thread, virtual on Java 21 and above, on a nested context, with a forked conversation by default, or an isolated one.
+For durability, a parallel node is atomic: a run interrupted in the middle of one resumes by executing it again as a whole.&lt;/p&gt;
+&lt;h2 id=&quot;the-pipeline-and-cross-cutting-features&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#the-pipeline-and-cross-cutting-features&quot; aria-label=&quot;the pipeline and cross cutting features permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;The pipeline and cross-cutting features&lt;/h2&gt;
+&lt;p&gt;The context also hosts the &lt;code&gt;ExecutionPipeline&lt;/code&gt;, and that is where everything that is not the business of your graph goes.&lt;/p&gt;
+&lt;p&gt;A &lt;strong&gt;feature&lt;/strong&gt; installs into the pipeline of an agent in three ways:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Hooks&lt;/strong&gt; take part in the boundaries of a run and can read and change its context.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Interceptors&lt;/strong&gt; wrap an operation, such as a node, a model call or a tool call, and can change its arguments or result, retry it or skip it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Listeners&lt;/strong&gt; receive events asynchronously, for logging, tracing, metrics or interfaces, and cannot disturb the run.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The graph doesn&apos;t know about any of them.
+A feature that records conversation memory, one that traces model calls, one that enforces a policy on tools, all plug in the same way, and a feature enabled on the top-level agent also observes its subagents.
+The graph focuses on the business logic, and the cross-cutting concerns stay out of it.&lt;/p&gt;
+&lt;p&gt;You enable a &lt;code&gt;Feature&lt;/code&gt; on the builder of an agent, and the most important cross-cutting behaviors of the framework works exactly this way.&lt;/p&gt;
+&lt;h2 id=&quot;durability-crash-recovery-and-human-in-the-loop&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#durability-crash-recovery-and-human-in-the-loop&quot; aria-label=&quot;durability crash recovery and human in the loop permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Durability: crash recovery and human in the loop&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;CheckpointFeature&lt;/code&gt; is a feature that installs an interceptor on nodes.
+After each node completes, it saves a &lt;strong&gt;checkpoint&lt;/strong&gt;: where the run is, its conversation, its storage.&lt;/p&gt;
+&lt;p&gt;This is what makes a run durable.
+If the process crashes, running the agent again with the same run identification picks it up after the last completed node, with the model calls and tools of the finished nodes not executed again.
+It works at any depth, inside subgraphs and subagents, and the checkpoints of a run are deleted once it completes.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://static.spring.io/blog/ebottard/20261209/crash-recovery.svg&quot; alt=&quot;Crash recovery with checkpoints&quot;&gt;&lt;/p&gt;
+&lt;p&gt;It is also what makes &lt;strong&gt;human in the loop&lt;/strong&gt; possible, with no further machinery.
+&lt;code&gt;AgentNodes.interrupt(..)&lt;/code&gt; pauses the run with a question.
+Nothing is running while the question waits for an answer, which can take minutes or days, and even a restart of the application in between, with a durable store such as the file-based one.
+Answering resumes the run where it left off.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://static.spring.io/blog/ebottard/20261209/human-in-the-loop.svg&quot; alt=&quot;Human in the loop&quot;&gt;&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-java&quot;&gt;Agent&amp;#x3C;Trip, PackingList&gt; agent = ModelGraphAgent.builder(graph, chatModel)
+    .tools(new WeatherTools())
+    .instructions(&quot;You help travelers plan trips&quot;)
+    .enable(new CheckpointFeature(checkpointStore))
+    .build();
+
+try {
+    agent.result(new Trip(&quot;Lisbon&quot;, 4));
+}
+catch (InteractionRequiredException ex) {
+    // ex.getPayload() is the question, shown to a human whenever it suits them
+    PackingList list = agent.resumeResult(ex.getRunId(), new Approval(true, &quot;Looks good&quot;)).output();
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;When the run resumes, the model is not called again for the forecast: the run continues from its last checkpoint, running again the &lt;code&gt;approve&lt;/code&gt; step, which this time receives the answer.&lt;/p&gt;
+&lt;p&gt;Two consequences are worth keeping in mind.
+A graph follows its edges again from the output of the last completed node when it resumes, so the conditions of your edges must be pure functions of that output.&lt;/p&gt;
+&lt;h2 id=&quot;wrapping-up&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#wrapping-up&quot; aria-label=&quot;wrapping up permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Wrapping up&lt;/h2&gt;
+&lt;p&gt;A &lt;code&gt;ModelGraphAgent&lt;/code&gt; is an agent whose harness is a graph.
+The same typed nodes and edges, the same ExecutionContext concept, the same features that describe a workflow of agents describe the inside of a single one.
+Durability, observability and composition then come from the framework, not from each agent.&lt;/p&gt;
+&lt;p&gt;To dig deeper, read the &lt;a href=&quot;https://github.com/spring-projects-experimental/spring-ai-agent/blob/main/DESIGN.md&quot;&gt;DESIGN.md&lt;/a&gt; of the project, and the integration tests of the repository, which all run offline with a scripted model: &lt;code&gt;HumanInTheLoopTests&lt;/code&gt;, &lt;code&gt;ParallelTests&lt;/code&gt;, &lt;code&gt;TripPlannerTests&lt;/code&gt;.
+We&apos;d love your feedback on the API, in the issues of the repository, before it settles on its way to Spring AI 3.0.&lt;/p&gt;</content:encoded></item><item><title><![CDATA[Fullstack rendering with Spring and Compose HTML]]></title><link>https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html</link><guid isPermaLink="true">https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html</guid><dc:creator><![CDATA[sdeleuze]]></dc:creator><pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;In the last few months, I have been exploring a new way to render web pages in Spring applications with &lt;a href=&quot;https://github.com/JetBrains/compose-multiplatform/tree/master/html/eap&quot;&gt;Compose HTML&lt;/a&gt; in collaboration with JetBrains, who recently shared their side of the story in the &lt;a href=&quot;https://blog.jetbrains.com/kotlin/2026/08/exploring-compose-html-for-server-side-rendering/&quot;&gt;Exploring Compose HTML for Server-Side Rendering&lt;/a&gt; blog post. Today, I am happy to share &lt;a href=&quot;https://github.com/sdeleuze/spring-compose-html&quot;&gt;spring-compose-html&lt;/a&gt;, an experimental Spring integration for the Compose HTML Early Access Preview.&lt;/p&gt;
+&lt;p&gt;It renders typed &lt;code&gt;@Composable&lt;/code&gt; functions as HTML pages on the server side with Spring MVC (or Spring WebFlux), with optional client-side &lt;a href=&quot;https://en.wikipedia.org/wiki/Hydration_(web_development)&quot;&gt;hydration&lt;/a&gt; with &lt;a href=&quot;https://kotlinlang.org/docs/whatsnew25.html#kotlin-wasm-is-stable&quot;&gt;Kotlin/Wasm which is now stable&lt;/a&gt; or Kotlin/JS. Components are written in Kotlin, but the rest of your application can be written in Java, as shown &lt;a href=&quot;#usage-from-java&quot;&gt;below&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://static.spring.io/blog/sdeleuze/20261109/spring-compose-html.png&quot; alt=&quot;Spring Compose HTML&quot;&gt;&lt;/p&gt;
+&lt;p&gt;The server renders the whole page (1), the browser displays it immediately (2), and only the interactive islands are hydrated (3).&lt;/p&gt;
+&lt;h2 id=&quot;why-compose-html&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#why-compose-html&quot; aria-label=&quot;why compose html permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Why Compose HTML?&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;One language from server to browser&lt;/strong&gt;: the same typed components can be rendered on the server and, when needed, made interactive in the browser, without a separate frontend project. Rendering pages on the server and hydrating only the interactive parts shares some principles with the &lt;a href=&quot;https://docs.astro.build/en/concepts/islands/&quot;&gt;Astro Islands architecture&lt;/a&gt; or &lt;a href=&quot;https://nextjs.org/docs/pages/building-your-application/rendering/server-side-rendering&quot;&gt;Next.js Server-Side Rendering&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Type-safe and secure&lt;/strong&gt;: pages are regular Kotlin functions compiled at build time, with no template parsed or expression language evaluated at runtime, which makes Compose HTML immune by design to the server-side template injection vulnerabilities that have regularly affected template engines. Components only receive typed parameters, so errors like a misspelled property are caught at compile time, and text and attribute values are HTML-escaped by default.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fast&lt;/strong&gt;: since there is no template to interpret, Compose HTML renders roughly 5x to 10x more pages per second than Thymeleaf or JMustache, as shown in the &lt;a href=&quot;#performance&quot;&gt;performance&lt;/a&gt; section below.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Proven&lt;/strong&gt;: it reuses the declarative programming model and runtime that millions of Android developers rely on to build mobile UIs with &lt;a href=&quot;https://developer.android.com/compose&quot;&gt;Jetpack Compose&lt;/a&gt;, applied to HTML and CSS.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;For Spring developers, it is an alternative to traditional templating engines like &lt;a href=&quot;https://www.thymeleaf.org/&quot;&gt;Thymeleaf&lt;/a&gt;, &lt;a href=&quot;https://freemarker.apache.org/index.html&quot;&gt;FreeMarker&lt;/a&gt; or &lt;a href=&quot;https://github.com/samskivert/jmustache&quot;&gt;JMustache&lt;/a&gt;, to fullstack UI frameworks like &lt;a href=&quot;https://vaadin.com/&quot;&gt;Vaadin&lt;/a&gt;, and for many websites, a simpler alternative to the combination of REST endpoints with a React or Angular frontend: one project, one language, and interactivity only where needed.&lt;/p&gt;
+&lt;h2 id=&quot;how-does-it-work&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#how-does-it-work&quot; aria-label=&quot;how does it work permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;How does it work?&lt;/h2&gt;
+&lt;p&gt;Compose is made of layers: a Kotlin compiler plugin and a runtime, which track state and update the UI efficiently, and UI component libraries on top. Jetpack Compose and Compose Multiplatform provide mobile and desktop components like &lt;code&gt;Column&lt;/code&gt;, &lt;code&gt;Row&lt;/code&gt; or Material widgets, drawn by Compose itself. Compose HTML keeps the same compiler plugin and runtime, but swaps those components for HTML elements and CSS: you write &lt;code&gt;Div&lt;/code&gt;, &lt;code&gt;Button&lt;/code&gt; or &lt;code&gt;Form&lt;/code&gt;, which map directly to the HTML sent to the browser, so existing web skills still apply.&lt;/p&gt;
+&lt;h2 id=&quot;server-side-rendering&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#server-side-rendering&quot; aria-label=&quot;server side rendering permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Server-side rendering&lt;/h2&gt;
+&lt;p&gt;The simplest use case is a regular Spring controller rendering a page. A &lt;code&gt;composeDocument&lt;/code&gt; function returning a &lt;code&gt;ComposeHtmlView&lt;/code&gt; is provided for either Spring MVC or Spring WebFlux. It renders a complete HTML document, doctype included, described with Kotlin code using typed parameters: no view names, no template files, no &lt;code&gt;Map&lt;/code&gt; model. Styles are typed too, declared in a &lt;code&gt;StyleSheet&lt;/code&gt;:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-kotlin&quot;&gt;@Controller
+class TodoController(private val repository: TodoRepository) {
+
+    @GetMapping(&quot;/&quot;)
+    fun page(): ComposeHtmlView {
+        val todos = repository.findAll()
+        return composeDocument {
+            Html(attrs = { lang(&quot;en&quot;) }) {
+                Head {
+                    Title { Text(&quot;Todos&quot;) }
+                    Style(TodoStyles)
+                }
+                Body {
+                    H1 { Text(&quot;Todos (${todos.size})&quot;) }
+                    Ul(attrs = { classes(TodoStyles.list) }) {
+                        todos.forEach { todo -&gt; Li { Text(todo.title) } }
+                    }
+                }
+            }
+        }
+    }
+}
+
+object TodoStyles : StyleSheet() {
+    val list by style {
+        padding(0.px)
+        color(Color(&quot;#2f6f5e&quot;))
+    }
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Parts of the page can be extracted into regular &lt;code&gt;@Composable&lt;/code&gt; functions with typed parameters to be reused across pages, and user actions can be handled with plain HTML forms posted to controllers. The result is plain server-rendered HTML, without any JavaScript or Wasm involved.&lt;/p&gt;
+&lt;p&gt;Existing HTML and CSS, like a design mockup or pages from a legacy application, can be converted to Compose HTML with coding agents. Since Compose HTML is statically typed, it is a great fit for them: the compiler catches their mistakes, giving them fast and precise feedback.&lt;/p&gt;
+&lt;h2 id=&quot;usage-from-java&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#usage-from-java&quot; aria-label=&quot;usage from java permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Usage from Java&lt;/h2&gt;
+&lt;p&gt;In a Java project, Compose HTML can be used as a pure view rendering technology, like Thymeleaf or JMustache would be. Composable functions and lambdas can only be written in Kotlin, but the rest of the Spring application (controllers, services, repositories, tests) stays in Java. Java and Kotlin sources live side by side in the same Gradle module with the Kotlin JVM and Compose compiler plugins applied, Java sources in &lt;code&gt;src/main/java&lt;/code&gt; and Kotlin sources in &lt;code&gt;src/main/kotlin&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;The Kotlin side exposes a regular function returning a Spring MVC &lt;code&gt;View&lt;/code&gt;, with a &lt;code&gt;@file:JvmName&lt;/code&gt; annotation to give it a Java-friendly class name:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-kotlin&quot;&gt;@file:JvmName(&quot;TodoPage&quot;)
+
+fun todoView(todos: List&amp;#x3C;Todo&gt;): View = composeDocument {
+    Html(attrs = { lang(&quot;en&quot;) }) {
+        Head {
+            Title { Text(&quot;Todos&quot;) }
+            Style(TodoStyles)
+        }
+        Body {
+            H1 { Text(&quot;Todos (${todos.size})&quot;) }
+            Ul(attrs = { classes(TodoStyles.list) }) {
+                todos.forEach { todo -&gt; Li { Text(todo.title) } }
+            }
+        }
+    }
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The Java controller calls it with the typed parameters of the page:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-java&quot;&gt;@Controller
+public class TodoController {
+
+	private final TodoRepository repository;
+
+	public TodoController(TodoRepository repository) {
+		this.repository = repository;
+	}
+
+	@GetMapping(&quot;/&quot;)
+	public View page() {
+		return TodoPage.todoView(this.repository.findAll());
+	}
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;See the &lt;a href=&quot;https://github.com/sdeleuze/spring-compose-html/tree/main/examples/ssr-todo-java&quot;&gt;&lt;code&gt;ssr-todo-java&lt;/code&gt;&lt;/a&gt; example for a complete Java application.&lt;/p&gt;
+&lt;h2 id=&quot;optional-client-side-hydration&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#optional-client-side-hydration&quot; aria-label=&quot;optional client side hydration permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Optional client-side hydration&lt;/h2&gt;
+&lt;p&gt;When some parts of the page need to be interactive, the related components can be shared between the server and the browser: the server renders them as HTML, and the browser hydrates them to make them interactive.&lt;/p&gt;
+&lt;p&gt;The project is typically split in three Gradle modules:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;shared&lt;/code&gt;: Kotlin Multiplatform library with &lt;code&gt;jvm&lt;/code&gt; and &lt;code&gt;wasmJs&lt;/code&gt; targets, the Compose compiler plugin and the &lt;code&gt;androidx.compose.runtime:runtime&lt;/code&gt;, &lt;code&gt;org.jetbrains.compose.html.eap:html-core-eap&lt;/code&gt; and &lt;code&gt;org.jetbrains.compose.html:kotlinx-browser-common-subset&lt;/code&gt; dependencies, containing the components.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;server&lt;/code&gt;: Spring Boot application depending on &lt;code&gt;shared&lt;/code&gt; and &lt;code&gt;spring-compose-html-webmvc&lt;/code&gt; (or &lt;code&gt;-webflux&lt;/code&gt;), serving the frontend bundle as static resources.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;frontend&lt;/code&gt;: Kotlin/Wasm browser application depending on &lt;code&gt;shared&lt;/code&gt;, whose &lt;code&gt;main()&lt;/code&gt; calls &lt;code&gt;hydrateRoot&lt;/code&gt;, packaged as a JavaScript bundle with &lt;code&gt;wasmJsBrowserDistribution&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;shared-components&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#shared-components&quot; aria-label=&quot;shared components permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Shared components&lt;/h3&gt;
+&lt;p&gt;Shared components are written once in the &lt;code&gt;shared&lt;/code&gt; Kotlin Multiplatform module, compiled for both the JVM and Wasm, and can leverage state and event handlers:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-kotlin&quot;&gt;@Composable
+fun Counter(initialCount: Int, onCountChange: (Int) -&gt; Unit = {}) {
+    var count by remember(initialCount) { mutableStateOf(initialCount) }
+
+    Div(attrs = { classes(CounterStyles.card) }) {
+        Output { Text(&quot;$count&quot;) }
+        Button(attrs = {
+            type(ButtonType.Button)
+            onClick {
+                count++
+                onCountChange(count)
+            }
+        }) { Text(&quot;Increment&quot;) }
+    }
+}
+
+object CounterStyles : StyleSheet() {
+    val card by style {
+        display(DisplayStyle.Flex)
+        gap(24.px)
+        padding(48.px)
+    }
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The UI is a function of the state. &lt;code&gt;mutableStateOf&lt;/code&gt; creates a value observed by Compose, and &lt;code&gt;remember&lt;/code&gt; keeps it across executions. When &lt;code&gt;count++&lt;/code&gt; runs, the runtime re-executes only the composable functions reading &lt;code&gt;count&lt;/code&gt; (a &quot;recomposition&quot;) and updates only the DOM nodes that changed: no manual DOM manipulation, no diffing of the whole page. On the server, the same function runs once to produce HTML. In the browser, it keeps running and reacts to state changes.&lt;/p&gt;
+&lt;h3 id=&quot;initial-server-side-rendering&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#initial-server-side-rendering&quot; aria-label=&quot;initial server side rendering permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Initial server-side rendering&lt;/h3&gt;
+&lt;p&gt;The initial rendering of the page, including the shared components, is performed on the server, so the browser displays the content right away without waiting for any JavaScript or Wasm. Wrapping a shared component in a &lt;code&gt;HydrationRoot&lt;/code&gt; marks it as an island to hydrate later in the browser: it renders the component HTML along with its public initial state, serialized here with &lt;code&gt;Int::toString&lt;/code&gt;. The page also loads the browser entry point:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-kotlin&quot;&gt;@Controller
+class CounterController {
+
+    @GetMapping(&quot;/&quot;)
+    fun page(@RequestParam count: Int?) = composeDocument {
+        Html(attrs = { lang(&quot;en&quot;) }) {
+            Head {
+                Title { Text(&quot;Counter&quot;) }
+                Style(CounterStyles)
+            }
+            Body {
+                H1 { Text(&quot;Counter&quot;) }
+                HydrationRoot(count ?: 0, Int::toString, hydrationId = &quot;counter&quot;) {
+                    Counter(it)
+                }
+                Script(attrs = { type(ScriptType.Module); src(&quot;/counter.js&quot;) })
+            }
+        }
+    }
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h3 id=&quot;making-islands-interactive&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#making-islands-interactive&quot; aria-label=&quot;making islands interactive permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Making islands interactive&lt;/h3&gt;
+&lt;p&gt;The browser entry point, compiled to Kotlin/Wasm (or Kotlin/JS), hydrates the island with &lt;code&gt;hydrateRoot&lt;/code&gt; using the same component: it deserializes the initial state and reuses the server-rendered DOM, attaching the event handlers instead of rendering it again. The rest of the page stays static HTML:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-kotlin&quot;&gt;fun main() {
+    hydrateRoot(String::toInt, hydrationId = &quot;counter&quot;) {
+        Counter(it) { count -&gt; window.history.replaceState(null, &quot;&quot;, &quot;?count=$count&quot;) }
+    }
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h3 id=&quot;live-updates&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#live-updates&quot; aria-label=&quot;live updates permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Live updates&lt;/h3&gt;
+&lt;p&gt;Hydrated islands can also react to data pushed by the server, not only to user interactions. The &lt;a href=&quot;https://github.com/sdeleuze/spring-compose-html/tree/main/examples/sse-events&quot;&gt;&lt;code&gt;sse-events&lt;/code&gt;&lt;/a&gt; example renders an activity feed on the server, then adds new events at the top as the server publishes them with &lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events&quot;&gt;server-sent events&lt;/a&gt; (a Spring MVC &lt;code&gt;SseEmitter&lt;/code&gt;).&lt;/p&gt;
+&lt;p&gt;In the browser, the Kotlin/Wasm entry point hydrates the feed with the server-rendered events, then a &lt;code&gt;LiveFeed&lt;/code&gt; composable wrapping the shared &lt;code&gt;Feed&lt;/code&gt; component adds each received event to a mutable state list, which recomposes the feed:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-kotlin&quot;&gt;fun main() {
+    hydrateRoot(FeedEvent::deserializeAll, hydrationId = &quot;feed&quot;) { LiveFeed(it) }
+}
+
+@Composable
+fun LiveFeed(initialEvents: List&amp;#x3C;FeedEvent&gt;) {
+    val events = remember { initialEvents.toMutableStateList() }
+    var live by remember { mutableStateOf(false) }
+
+    DisposableEffect(Unit) {
+        // Only receive the events published after the latest one rendered on the server
+        val eventSource = EventSource(&quot;/events?after=${initialEvents.firstOrNull()?.id ?: 0}&quot;)
+        eventSource.onopen = { live = true }
+        eventSource.onerror = { live = false }
+        eventSource.onmessage = { message -&gt;
+            events.add(0, FeedEvent.deserialize(message.data.toString()))
+        }
+        onDispose { eventSource.close() }
+    }
+
+    Feed(events, live)
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Since composable functions can be re-executed at any recomposition, side effects like opening a connection are not performed directly in their body. &lt;code&gt;DisposableEffect&lt;/code&gt; runs its block once when the island enters the composition, here at hydration, and runs its &lt;code&gt;onDispose&lt;/code&gt; cleanup block, which closes the connection, when the island leaves it.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;EventSource&lt;/code&gt; is a typed Kotlin binding for the browser API, from &lt;a href=&quot;https://github.com/Kotlin/kotlinx-browser&quot;&gt;kotlinx-browser&lt;/a&gt;, which covers most DOM and browser APIs (&lt;code&gt;fetch&lt;/code&gt;, &lt;code&gt;WebSocket&lt;/code&gt;, &lt;code&gt;localStorage&lt;/code&gt;, etc.) for Kotlin/Wasm and Kotlin/JS. Shared components, also compiled for the JVM, use the &lt;code&gt;kotlinx-browser-common-subset&lt;/code&gt; provided by Compose HTML instead, with placeholder implementations on the JVM.&lt;/p&gt;
+&lt;p&gt;The &lt;code&gt;FeedEvent&lt;/code&gt; class is defined once in the &lt;code&gt;shared&lt;/code&gt; module, and used both by the server to publish events and by the browser to read them. This is a big advantage of using the same language on both sides: no cross-language bindings, like TypeScript types generated from an OpenAPI schema, to generate and keep in sync with the server code.&lt;/p&gt;
+&lt;h2 id=&quot;data-points&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#data-points&quot; aria-label=&quot;data points permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Data points&lt;/h2&gt;
+&lt;p&gt;These data points were measured with Compose HTML &lt;code&gt;0.0.2+dev8&lt;/code&gt;.&lt;/p&gt;
+&lt;h3 id=&quot;performance&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#performance&quot; aria-label=&quot;performance permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Performance&lt;/h3&gt;
+&lt;p&gt;The benchmark measures with &lt;a href=&quot;https://github.com/openjdk/jmh&quot;&gt;JMH&lt;/a&gt; the rendering throughput of the todo application page listing 10 todos, with &lt;code&gt;spring-compose-html-webmvc&lt;/code&gt;, against Thymeleaf 3.1.5 and JMustache 1.16 variants.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://static.spring.io/blog/sdeleuze/20261109/benchmark.svg&quot; alt=&quot;Rendering throughput&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Compose HTML renders roughly 5x to 10x more pages per second than the templating engine variants, depending on whether the lowering plugin is applied.&lt;/p&gt;
+&lt;h3 id=&quot;static-assets-size&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#static-assets-size&quot; aria-label=&quot;static assets size permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Static assets size&lt;/h3&gt;
+&lt;p&gt;For the hydration islands example, the JS/Wasm assets transferred for the first page are approximately 176 KB with Gzip enabled, then they are cached (same assets for all pages for now). Approximately 86% is infrastructure (Compose, Kotlin stdlib) and 14% is specific to this website. Pages without islands ship no JavaScript or Wasm at all.&lt;/p&gt;
+&lt;p&gt;The breakdown by package of the Wasm code size (function bodies only) is the following (generated with Binaryen argument &lt;code&gt;-g&lt;/code&gt;):&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://static.spring.io/blog/sdeleuze/20261109/wasm-analysis.svg&quot; alt=&quot;Wasm code size breakdown&quot;&gt;&lt;/p&gt;
+&lt;p&gt;Reducing the size is theoretically possible, but would require some work on the toolchain and library.&lt;/p&gt;
+&lt;h2 id=&quot;build&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#build&quot; aria-label=&quot;build permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Build&lt;/h2&gt;
+&lt;h3 id=&quot;dependencies&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#dependencies&quot; aria-label=&quot;dependencies permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Dependencies&lt;/h3&gt;
+&lt;p&gt;The libraries are not published yet, so you need to clone the &lt;a href=&quot;https://github.com/sdeleuze/spring-compose-html&quot;&gt;repository&lt;/a&gt; and install them in your local Maven repository with:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-shell&quot;&gt;./gradlew publishToMavenLocal
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Then add the dependency matching your web stack:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;org.springframework.experimental:spring-compose-html-webmvc&lt;/code&gt; for Spring MVC&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;org.springframework.experimental:spring-compose-html-webflux&lt;/code&gt; for Spring WebFlux&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The Compose runtime comes from the Google Maven repository, and the Compose HTML EAP artifacts from the JetBrains development repository:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-kotlin&quot;&gt;repositories {
+    mavenCentral()
+    google()
+    maven(&quot;https://packages.jetbrains.team/maven/p/cmp/dev&quot;)
+    mavenLocal()
+}
+
+dependencies {
+    implementation(&quot;org.springframework.experimental:spring-compose-html-webmvc:0.1.0-SNAPSHOT&quot;)
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h3 id=&quot;plugins&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#plugins&quot; aria-label=&quot;plugins permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Plugins&lt;/h3&gt;
+&lt;p&gt;The Compose compiler plugin must be applied to the application (alongside the Kotlin JVM or Multiplatform plugin), and the Compose HTML lowering plugin can optionally be applied for faster rendering (see the &lt;a href=&quot;#performance&quot;&gt;performance&lt;/a&gt; data points above):&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-kotlin&quot;&gt;plugins {
+    id(&quot;org.jetbrains.kotlin.plugin.compose&quot;) version &quot;2.4.21&quot;
+    // Optional, lowers static parts at compile time for faster rendering
+    id(&quot;org.jetbrains.compose.html.lowering&quot;) version &quot;0.0.2+dev8&quot;
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Like the Compose HTML EAP artifacts, the lowering plugin comes from the JetBrains development repository, to declare in &lt;code&gt;settings.gradle.kts&lt;/code&gt;:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-kotlin&quot;&gt;pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven(&quot;https://packages.jetbrains.team/maven/p/cmp/dev&quot;)
+    }
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h3 id=&quot;hot-reload&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#hot-reload&quot; aria-label=&quot;hot reload permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Hot reload&lt;/h3&gt;
+&lt;p&gt;Spring Boot devtools restarts the application when classes on its classpath change, and Gradle continuous build recompiles them when sources change. Combined, they allow you to see your component updates after a simple browser reload, with &lt;code&gt;spring-boot-devtools&lt;/code&gt; added as a &lt;code&gt;developmentOnly&lt;/code&gt; dependency.&lt;/p&gt;
+&lt;p&gt;For a single module application, run &lt;code&gt;./gradlew bootRun&lt;/code&gt; in one terminal and &lt;code&gt;./gradlew -t classes&lt;/code&gt; in another one.&lt;/p&gt;
+&lt;p&gt;With hydration, the &lt;code&gt;server&lt;/code&gt; module needs some customization to use the &lt;code&gt;shared&lt;/code&gt; module classes directories instead of its JAR, otherwise devtools won&apos;t detect updates. First, enable the classes variant of Kotlin modules for the JVM target in &lt;code&gt;gradle.properties&lt;/code&gt;:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-properties&quot;&gt;kotlin.jvm.addClassesVariant=true
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Then, in the &lt;code&gt;server&lt;/code&gt; module &lt;code&gt;build.gradle.kts&lt;/code&gt;, customize the &lt;code&gt;bootRun&lt;/code&gt; classpath to resolve the &lt;code&gt;shared&lt;/code&gt; module from the compilation classpath (classes directories) and the other dependencies from the runtime classpath:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-kotlin&quot;&gt;tasks.bootRun {
+    val isShared = { id: ComponentIdentifier -&gt;
+        id is ProjectComponentIdentifier &amp;#x26;&amp;#x26; id.projectPath == &quot;:shared&quot;
+    }
+    classpath = sourceSets.main.get().output +
+        configurations.compileClasspath.get().incoming.artifactView { componentFilter(isShared) }.files +
+        configurations.runtimeClasspath.get().incoming.artifactView { componentFilter { !isShared(it) } }.files
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Assuming the &lt;code&gt;server&lt;/code&gt; module &lt;code&gt;processResources&lt;/code&gt; task copies the &lt;code&gt;frontend&lt;/code&gt; bundle into its static resources like in the &lt;a href=&quot;https://github.com/sdeleuze/spring-compose-html/blob/main/examples/hydration-counter/server/build.gradle.kts&quot;&gt;hydration-counter&lt;/a&gt; example, start the application with:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-shell&quot;&gt;./gradlew :server:bootRun
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;And run the continuous build in another terminal:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-shell&quot;&gt;./gradlew -t :shared:compileKotlinJvm :server:processResources
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;When a component is updated, devtools restarts the server with the new &lt;code&gt;shared&lt;/code&gt; classes, and the updated frontend bundle is served after a browser reload.&lt;/p&gt;
+&lt;h2 id=&quot;whats-next&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#whats-next&quot; aria-label=&quot;whats next permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;What&apos;s next?&lt;/h2&gt;
+&lt;p&gt;Our goal is to define what a great server-side rendering and hydration experience with Spring and Compose HTML should look like. spring-compose-html is experimental and built on top of an Early Access Preview, so APIs will evolve, and we will consider it for &lt;a href=&quot;https://github.com/spring-projects/spring-framework/issues/37664&quot;&gt;inclusion in Spring Framework&lt;/a&gt; once Compose HTML is released as a stable module of the &lt;a href=&quot;https://github.com/JetBrains/compose-multiplatform/&quot;&gt;compose-multiplatform&lt;/a&gt; project.&lt;/p&gt;
+&lt;p&gt;Please give it a try with the &lt;a href=&quot;https://github.com/sdeleuze/spring-compose-html/tree/main/examples&quot;&gt;examples&lt;/a&gt; and share your feedback on &lt;a href=&quot;https://github.com/spring-projects/spring-framework/issues/37664&quot;&gt;the related Spring Framework issue&lt;/a&gt; or in the &lt;a href=&quot;https://github.com/sdeleuze/spring-compose-html/issues&quot;&gt;spring-compose-html&lt;/a&gt; issue tracker.&lt;/p&gt;</content:encoded></item></channel></rss>
